@@ -1,0 +1,9 @@
+:root {
+    --lc-single-line: "See All Games";
+    --lc-split-line1: "See All Games";
+    --lc-split-line2: "";
+}
+:root {
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}

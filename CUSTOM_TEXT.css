@@ -1,0 +1,29 @@
+/*
+ ============================================================
+                   EDIT YOUR CUSTOM TEXT HERE
+ ============================================================
+
+ File:
+ ~/homebrew/themes/Library Capsule Text Customization/CUSTOM_TEXT.css
+
+ ONE LINE
+ --------
+ Change the text inside the quotes:
+
+     --lc-custom-line1: "My Custom Text";
+     --lc-custom-line2: "";
+
+ TWO LINES
+ ---------
+ Example:
+
+     --lc-custom-line1: "My Custom";
+     --lc-custom-line2: "Text";
+
+ Save this file, then refresh/reload CSS Loader.
+ ============================================================
+*/
+
+:root {
+    --lc-custom-line1: "Edit config in";
+    --lc-custom-line2: "~homebrew/themes/";

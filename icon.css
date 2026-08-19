@@ -1,0 +1,73 @@
+/*
+ * ICON TEXT OPTION
+ *
+ * Uses the same visual controls as text:
+ * - Text Size -> icon size
+ * - Bold -> slightly heavier squares
+ * - Text Color -> icon color + alpha
+ * - Capsule Color / Blur continue to apply normally
+ */
+
+/* Hide Steam's original label. */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"],
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"] *,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"],
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"] * {
+    font-size: 0 !important;
+}
+
+/* No first pseudo-element in icon mode. */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"]::before,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"]::before {
+    content: none !important;
+    display: none !important;
+}
+
+/* Perfectly centered four-square Library icon. */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"]::after,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"]::after {
+    content: "" !important;
+
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+
+    width: var(--lc-icon-size, 64px) !important;
+    height: var(--lc-icon-size, 64px) !important;
+    transform: translate(-50%, -50%) !important;
+
+    display: block !important;
+    z-index: 30 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    color: var(--lc-text-color, #FFFFFFB8) !important;
+
+    background:
+        linear-gradient(currentColor 0 0)
+            0 0 / var(--lc-icon-square, 42%) var(--lc-icon-square, 42%) no-repeat,
+        linear-gradient(currentColor 0 0)
+            100% 0 / var(--lc-icon-square, 42%) var(--lc-icon-square, 42%) no-repeat,
+        linear-gradient(currentColor 0 0)
+            0 100% / var(--lc-icon-square, 42%) var(--lc-icon-square, 42%) no-repeat,
+        linear-gradient(currentColor 0 0)
+            100% 100% / var(--lc-icon-square, 42%) var(--lc-icon-square, 42%) no-repeat !important;
+
+    pointer-events: none !important;
+}

@@ -1,0 +1,10 @@
+:root {
+    --lc-single-line: "My games & apps";
+    --lc-split-line1: "My games & apps";
+    --lc-split-line2: "";
+}
+:root {
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}
+

@@ -1,0 +1,39 @@
+/*
+ * Custom-mode display controller.
+ *
+ * This deliberately overrides Separate Two-Word Labels so the in-capsule
+ * instructions are always clean and centered.
+ */
+:root {
+    --lc-active-line1: var(--lc-custom-line1, "EDIT CUSTOM TEXT");
+    --lc-active-line2: var(--lc-custom-line2, "CUSTOM_TEXT.css");
+    --lc-active-line1-offset: -0.62em;
+    --lc-active-line2-offset: 0.62em;
+}
+
+/*
+ * Keep the tutorial/readout inside the capsule.
+ * Text Size still scales it, but long overflow is prevented.
+ */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"]::before,
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"]::after,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"]::before,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"]::after {
+    width: calc(100% - 36px) !important;
+    max-width: calc(100% - 36px) !important;
+    left: 18px !important;
+    right: 18px !important;
+    overflow: hidden !important;
+    white-space: nowrap !important;
+    text-overflow: ellipsis !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}

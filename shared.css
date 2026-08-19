@@ -1,0 +1,72 @@
+/*
+ * Library Capsule Text Customization
+ * 1.0.0
+ * Author: Muucuusss
+ */
+
+:root {
+    --lc-font-size: 16px;
+    --lc-font-weight: 500;
+    --lc-font-style: normal;
+
+    /*
+     * Icon mode follows the normal text controls:
+     * - Text Size controls overall icon size.
+     * - Bold makes the four squares slightly heavier.
+     * - Text Color controls icon color/alpha.
+     */
+    --lc-icon-size: calc(var(--lc-font-size, 16px) * 4);
+    --lc-icon-square: 42%;
+
+    /*
+     * Defaults approximate Steam's stock appearance.
+     * Custom Color overrides these variables from QAM.
+     */
+    --lc-text-color: #FFFFFFB8;
+    --lc-capsule-color: #30343899;
+    --lc-capsule-blur: 0px;
+
+    --lc-single-line: "Library";
+    --lc-split-line1: "Library";
+    --lc-split-line2: "";
+
+    --lc-active-line1: var(--lc-single-line);
+    --lc-active-line2: "";
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}
+
+/* Capsule background / blur applies in both Default and replacement modes. */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"],
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"] {
+    position: relative !important;
+    background: var(--lc-capsule-color, #30343899) !important;
+
+    -webkit-backdrop-filter: blur(var(--lc-capsule-blur, 0px)) !important;
+    backdrop-filter: blur(var(--lc-capsule-blur, 0px)) !important;
+}
+
+/*
+ * Size, bold and text color also affect Steam's untouched Default label.
+ */
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"],
+.BasicUI
+.gamepadhomerecentgames_RecentGamesContainer_2_cRk
+[data-id="GoToLibrary"] *,
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"],
+.BasicUI
+._2_cRkGdbegoIbiRsy_-I7
+[data-id="GoToLibrary"] * {
+    font-size: var(--lc-font-size, 16px) !important;
+    font-weight: var(--lc-font-weight, 500) !important;
+    font-style: var(--lc-font-style, normal) !important;
+    color: var(--lc-text-color, #FFFFFFB8) !important;
+}

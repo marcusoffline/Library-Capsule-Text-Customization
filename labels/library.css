@@ -1,0 +1,10 @@
+:root {
+    --lc-single-line: "Library";
+    --lc-split-line1: "Library";
+    --lc-split-line2: "";
+}
+:root {
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}
+

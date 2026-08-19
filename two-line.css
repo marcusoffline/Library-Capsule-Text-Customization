@@ -1,0 +1,11 @@
+:root {
+    --lc-active-line1: var(--lc-split-line1);
+    --lc-active-line2: var(--lc-split-line2);
+    --lc-active-line1-offset: -0.58em;
+    --lc-active-line2-offset: 0.58em;
+}
+
+/* If there is no second line, keep the only line centered. */
+:root:has(body) {
+    /* Intentionally empty: per-label split variables decide content. */
+}

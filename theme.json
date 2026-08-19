@@ -1,0 +1,283 @@
+{
+  "name": "Library Capsule Text Customization",
+  "display_name": "Library Capsule Text Customization",
+  "author": "Muucuusss",
+  "target": "Home",
+  "version": "1.0.0",
+  "manifest_version": 9,
+  "description": "Customize the text, text styling, capsule color and blur of Steam Home's View more in your Library capsule.",
+  "tabs": {
+    "default": [
+      "bigpicture"
+    ]
+  },
+  "inject": {
+    "shared.css": []
+  },
+  "patches": {
+    "Text": {
+      "type": "dropdown",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Icon": {
+          "icon.css": []
+        },
+        "Games": {
+          "replacement.css": [],
+          "labels/games.css": []
+        },
+        "More": {
+          "replacement.css": [],
+          "labels/more.css": []
+        },
+        "More Games": {
+          "replacement.css": [],
+          "labels/more-games.css": []
+        },
+        "All Games": {
+          "replacement.css": [],
+          "labels/all-games.css": []
+        },
+        "Games & Apps": {
+          "replacement.css": [],
+          "labels/games-and-apps.css": []
+        },
+        "My Games": {
+          "replacement.css": [],
+          "labels/my-games.css": []
+        },
+        "My games & apps": {
+          "replacement.css": [],
+          "labels/my-games-and-apps.css": []
+        },
+        "Owned Games": {
+          "replacement.css": [],
+          "labels/owned-games.css": []
+        },
+        "Installed Games": {
+          "replacement.css": [],
+          "labels/installed-games.css": []
+        },
+        "Browse Games": {
+          "replacement.css": [],
+          "labels/browse-games.css": []
+        },
+        "Explore Games": {
+          "replacement.css": [],
+          "labels/explore-games.css": []
+        },
+        "Find More Games": {
+          "replacement.css": [],
+          "labels/find-more-games.css": []
+        },
+        "See All Games": {
+          "replacement.css": [],
+          "labels/see-all-games.css": []
+        },
+        "More Titles": {
+          "replacement.css": [],
+          "labels/more-titles.css": []
+        },
+        "Discover More": {
+          "replacement.css": [],
+          "labels/discover-more.css": []
+        },
+        "See More": {
+          "replacement.css": [],
+          "labels/see-more.css": []
+        },
+        "Explore": {
+          "replacement.css": [],
+          "labels/explore.css": []
+        },
+        "My Collection": {
+          "replacement.css": [],
+          "labels/my-collection.css": []
+        },
+        "Library": {
+          "replacement.css": [],
+          "labels/library.css": []
+        },
+        "Steam Library": {
+          "replacement.css": [],
+          "labels/steam-library.css": []
+        },
+        "Your Steam Library": {
+          "replacement.css": [],
+          "labels/your-steam-library.css": []
+        },
+        "View Steam Library": {
+          "replacement.css": [],
+          "labels/view-steam-library.css": []
+        },
+        "Game Library": {
+          "replacement.css": [],
+          "labels/game-library.css": []
+        },
+        "My Library": {
+          "replacement.css": [],
+          "labels/my-library.css": []
+        },
+        "View Library": {
+          "replacement.css": [],
+          "labels/view-library.css": []
+        },
+        "Browse Library": {
+          "replacement.css": [],
+          "labels/browse-library.css": []
+        },
+        "Explore Library": {
+          "replacement.css": [],
+          "labels/explore-library.css": []
+        },
+        "Open Library": {
+          "replacement.css": [],
+          "labels/open-library.css": []
+        },
+        "Full Library": {
+          "replacement.css": [],
+          "labels/full-library.css": []
+        },
+        "Go to Library": {
+          "replacement.css": [],
+          "labels/go-to-library.css": []
+        },
+        "More from your Library": {
+          "replacement.css": [],
+          "labels/more-from-your-library.css": []
+        },
+        "Game Hub": {
+          "replacement.css": [],
+          "labels/game-hub.css": []
+        },
+        "Game Vault": {
+          "replacement.css": [],
+          "labels/game-vault.css": []
+        },
+        "Custom": {
+          "replacement.css": [],
+          "CUSTOM_TEXT.css": [],
+          "custom-mode.css": []
+        }
+      }
+    },
+    "Separate Two-Word Labels": {
+      "type": "checkbox",
+      "default": "Off",
+      "values": {
+        "Off": {},
+        "On": {
+          "two-line.css": []
+        }
+      }
+    },
+    "Text Size": {
+      "type": "slider",
+      "default": "4 (Default)",
+      "values": {
+        "1": {
+          "sizes/1.css": []
+        },
+        "2": {
+          "sizes/2.css": []
+        },
+        "3": {
+          "sizes/3.css": []
+        },
+        "4 (Default)": {},
+        "5": {
+          "sizes/5.css": []
+        },
+        "6": {
+          "sizes/6.css": []
+        },
+        "7": {
+          "sizes/7.css": []
+        }
+      }
+    },
+    "Bold": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "No": {},
+        "Yes": {
+          "bold.css": []
+        }
+      }
+    },
+    "Italic": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "No": {},
+        "Yes": {
+          "italic.css": []
+        }
+      }
+    },
+    "Text Color": {
+      "type": "dropdown",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Custom Color": {}
+      },
+      "components": [
+        {
+          "name": "Custom Color",
+          "type": "color-picker",
+          "on": "Custom Color",
+          "default": "#FFFFFFB8",
+          "css_variable": "lc-text-color",
+          "tabs": [
+            "bigpicture"
+          ]
+        }
+      ]
+    },
+    "Capsule Color": {
+      "type": "dropdown",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Light": {
+          "capsule/light.css": []
+        },
+        "Custom Color": {}
+      },
+      "components": [
+        {
+          "name": "Custom Color",
+          "type": "color-picker",
+          "on": "Custom Color",
+          "default": "#30343899",
+          "css_variable": "lc-capsule-color",
+          "tabs": [
+            "bigpicture"
+          ]
+        }
+      ]
+    },
+    "Capsule Blur": {
+      "type": "slider",
+      "default": "0% (Default)",
+      "values": {
+        "0% (Default)": {},
+        "25%": {
+          "capsule/blur-25.css": []
+        },
+        "50%": {
+          "capsule/blur-50.css": []
+        },
+        "75%": {
+          "capsule/blur-75.css": []
+        },
+        "100%": {
+          "capsule/blur-100.css": []
+        }
+      }
+    }
+  }
+}

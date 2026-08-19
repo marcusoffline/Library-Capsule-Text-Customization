@@ -1,0 +1,7 @@
+:root {
+    --lc-single-line: "Games";
+    --lc-split-line1: "Games";
+    --lc-split-line2: "";
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}

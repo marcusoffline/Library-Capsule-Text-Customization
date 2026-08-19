@@ -1,0 +1,10 @@
+:root {
+    --lc-single-line: "More from your Library";
+    --lc-split-line1: "More from your Library";
+    --lc-split-line2: "";
+}
+:root {
+    --lc-active-line1-offset: 0em;
+    --lc-active-line2-offset: 0em;
+}
+
